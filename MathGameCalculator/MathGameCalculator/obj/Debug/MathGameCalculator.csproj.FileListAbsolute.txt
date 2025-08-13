@@ -1,0 +1,11 @@
+C:\Users\vikak\source\repos\MathGameCalculator\MathGameCalculator\bin\Debug\MathGameCalculator.exe.config
+C:\Users\vikak\source\repos\MathGameCalculator\MathGameCalculator\bin\Debug\MathGameCalculator.exe
+C:\Users\vikak\source\repos\MathGameCalculator\MathGameCalculator\bin\Debug\MathGameCalculator.pdb
+C:\Users\vikak\source\repos\MathGameCalculator\MathGameCalculator\obj\Debug\MathGameCalculator.csproj.AssemblyReference.cache
+C:\Users\vikak\source\repos\MathGameCalculator\MathGameCalculator\obj\Debug\MathGameCalculator.Form1.resources
+C:\Users\vikak\source\repos\MathGameCalculator\MathGameCalculator\obj\Debug\MathGameCalculator.Properties.Resources.resources
+C:\Users\vikak\source\repos\MathGameCalculator\MathGameCalculator\obj\Debug\MathGameCalculator.csproj.GenerateResource.cache
+C:\Users\vikak\source\repos\MathGameCalculator\MathGameCalculator\obj\Debug\MathGameCalculator.csproj.CoreCompileInputs.cache
+C:\Users\vikak\source\repos\MathGameCalculator\MathGameCalculator\obj\Debug\MathGameCalculator.exe
+C:\Users\vikak\source\repos\MathGameCalculator\MathGameCalculator\obj\Debug\MathGameCalculator.pdb
+C:\Users\vikak\source\repos\MathGameCalculator\MathGameCalculator\obj\Debug\MathGameCalculator.exe.config
